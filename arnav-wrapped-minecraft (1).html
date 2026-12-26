@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arnav’s DM Wrapped</title>
+<meta name="claude:search" content="An animated story-style recap of a year of Instagram messages, with synthesized music and sound effects. Tap to move between colorful slides.">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--room:#e9e4f5;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--room:#17112b}}
+:root[data-theme="dark"]{color-scheme:dark;--room:#17112b}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--room);display:grid;place-items:center;font:500 18px/1.3 'Space Grotesk',system-ui,sans-serif}
+#s{position:relative;width:min(100%,430px);height:min(100%,820px);overflow:hidden;background:#3b1dd6;color:#fff;user-select:none;cursor:pointer}
+#bars{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:3px;z-index:3}
+#bars i{flex:1;height:4px;background:#8886;border-radius:4px;overflow:hidden}
+#bars b{display:block;height:100%;width:0;background:currentColor}
+#c{position:absolute;inset:0;padding:64px 24px 70px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+h1{font-size:44px;line-height:1;font-weight:800}
+.big{font-size:88px;line-height:.95;font-weight:800;letter-spacing:-.03em}
+.m{flex:none;background:#fff;color:#17112b;padding:11px 16px;border-radius:22px 22px 22px 5px;align-self:flex-start;max-width:90%}
+.r{background:#17112b;color:#fff;align-self:flex-end;border-radius:22px 22px 5px 22px}
+.row{display:grid;gap:3px}.row span{display:flex;justify-content:space-between}
+.row em{height:16px;background:currentColor;border-radius:9px;transform-origin:left;animation:g 1s both}
+#c>*{animation:p .45s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes p{from{opacity:0;transform:scale(.6)}}
+@keyframes g{from{transform:scaleX(0)}}
+.f{position:absolute;bottom:-50px;font-size:34px;animation:u 3.5s linear both;pointer-events:none}
+@keyframes u{to{transform:translateY(-900px) rotate(40deg)}}
+nav{position:absolute;bottom:14px;right:14px;display:flex;gap:8px;z-index:3}
+button{font:inherit;border:0;border-radius:30px;padding:9px 16px;background:#17112b;color:#fff;cursor:pointer}
+button:focus-visible{outline:3px solid #ffd23f}
+#again{align-self:center}
+#go{align-self:center;background:#ffd23f;color:#17112b;font-size:24px;font-weight:800;padding:16px 30px}
+.paused *{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){#c>*,.row em{animation:none}.f{display:none}}
+
+#s{isolation:isolate}
+h1,.big,#go{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase}
+h1{font-size:46px;line-height:1.08;align-self:flex-start;background:#000;color:#fff;padding:6px 14px;transform:rotate(-3deg);box-shadow:7px 7px 0 var(--b)}
+.big{font-size:clamp(76px,27vw,128px);line-height:1;letter-spacing:0;color:#fff;-webkit-text-stroke:3px #000;paint-order:stroke fill;text-shadow:7px 7px 0 var(--b);transform:rotate(-4deg)}
+.m{border:3px solid #000;box-shadow:6px 6px 0 #000;font-weight:700;border-radius:20px 20px 20px 3px;transform:rotate(-1deg)}
+.r{background:#000;box-shadow:6px 6px 0 var(--b);border-radius:20px 20px 3px 20px;transform:rotate(1.5deg)}
+.row{background:#000;color:#fff;padding:8px 12px;box-shadow:5px 5px 0 var(--b)}.row em{background:var(--b);border-radius:0}
+#c{z-index:1;gap:16px}
+#c>*{animation:p .6s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes p{from{opacity:0;translate:-120% 0;scale:1.4}}
+#art{position:absolute;inset:-60%;z-index:0;opacity:.3;animation:spin 30s linear infinite}
+.a0{background:repeating-conic-gradient(var(--b) 0 8deg,transparent 0 20deg)}
+.a1{background:repeating-radial-gradient(circle,var(--b) 0 26px,transparent 0 70px)}
+.a2{background:conic-gradient(var(--b) 25%,transparent 0 50%,var(--b) 0 75%,transparent 0) 0 0/110px 110px}
+@keyframes spin{to{rotate:360deg}}
+.w{position:absolute;inset:0;z-index:2;background:var(--b);pointer-events:none;animation:w .5s ease-in both}.w+.w{background:#000;animation-delay:.09s}
+@keyframes w{from{translate:0 0}to{translate:0 -105%}}
+.f{z-index:2}
+@media(prefers-reduced-motion:reduce){#art{animation:none}.w{display:none}}
+
+/* cleaner pass */
+#c{justify-content:safe center;padding:56px 28px 80px;gap:14px}
+h1{background:none;color:inherit;box-shadow:none;padding:0;transform:none;font-size:clamp(38px,12vw,54px);line-height:1.12;text-wrap:balance}
+.big{color:inherit;-webkit-text-stroke:0;text-shadow:5px 5px 0 var(--b);transform:none;margin:6px 0}
+.m,.r{border:0;box-shadow:0 8px 24px #0003;transform:none;font-size:19px;padding:13px 18px;text-wrap:pretty}
+.row{box-shadow:none;border-radius:14px;padding:10px 14px;background:#120d24}.row em{height:10px;border-radius:9px}
+#art,#art.a0,#art.a1,#art.a2{inset:0;opacity:1;animation:drift 9s ease-in-out infinite alternate;
+background:radial-gradient(circle at 100% 4%,var(--b) 0 110px,transparent 111px),radial-gradient(circle at 0 98%,var(--b) 0 150px,transparent 151px)}
+#art.a1{background:radial-gradient(circle at 0 0,transparent 0 120px,var(--b) 121px 150px,transparent 151px),radial-gradient(circle at 100% 100%,transparent 0 160px,var(--b) 161px 200px,transparent 201px)}
+#art.a2{background:linear-gradient(160deg,var(--b) 0 9%,transparent 9.2% 91%,var(--b) 91.2%)}
+@keyframes drift{to{scale:1.08}}
+@keyframes p{from{opacity:0;translate:0 28px}}
+@media(prefers-reduced-motion:reduce){#art{animation:none!important}}
+
+/* readability */
+#art{opacity:.18!important}
+.big{text-shadow:none}
+h1,.big{position:relative}
+.m{background:#fff;color:#120d24}.r{background:#120d24;color:#fff}
+.m,.r{font-size:20px;font-weight:700;line-height:1.35}
+.row{color:#fff;font-size:19px}.row em{background:#ffd23f}
+
+/* white titles */
+h1{color:#fff;letter-spacing:.02em}
+#c .big{color:#fff}
+</style></head><body>
+<main id="s" aria-live="polite"><div id="art"></div><div id="bars"></div><div id="c"></div>
+<nav hidden><button id="pp">Pause</button><button id="mu">Mute</button></nav></main>
+<script>
+const h=t=>`<h1>${t}</h1>`,B=t=>`<div class="big">${t}</div>`,m=t=>`<p class="m">${t}</p>`,r=t=>`<p class="m r">${t}</p>`,
+bar=(n,v,max)=>`<div class="row"><span><b>${n}</b><span>${v.toLocaleString('en-IN')}</span></span><em style="width:${v/max*100}%"></em></div>`;
+const Y='#ffd23f',P='#ff5fa2',G='#2ee6a6',U='#3b1dd6',O='#ff6b35',S='#6fd3ff',K='#17112b';
+const S_=[
+[U,'💬',h('Arnav’s DM Wrapped')+m('A year of typing. Sound on?')+'<button id="go">Play my Wrapped</button>'],
+[P,'💬',h('You did not hold back')+B('65,000')+m('messages in total')+r('34,500 of them were yours')],
+[O,'😂',h('Certified funny')+r('born to be material girl forced to be husband material')+m('it takes me 2 showers to read something in hindi')+r('aura? i earned all the aura bro none left for you')+m('just gaslight yourself into thinking you cooked')],
+[G,'🏆',h('Your top chats')+bar('ABC',21142,21142)+bar('DEF',13261,21142)+bar('GHI',6425,21142)+bar('JKL',3244,21142)+bar('Group chat',2256,21142)+bar('MNO',1757,21142)],
+[Y,'😱',h('OMG machine')+B('978')+m('omgs')+r('plus one “OHHH…” with over 30 h’s')],
+[K,'🤯',h('The mystery combo')+m('🙏🤣😭😎✌️💔🤨😝💢😔💀👍')+B('55')+r('times. The exact same string')],
+[U,'🗣️',h('Biggest monologue')+B('123')+m('messages in a row to ABC on 15 September')+r('No reply in between')],
+[K,'🐪',h('Greatest hits')+r('oh wait but i am not everyone i am arnav')+m('who has a better intro cocomelon or bluey?')+r('AN EXAM CANNOT B TUFF 😭😭')+m('WHY DO U TYPE AND THEN STOP')+r('i like camels')+m('i drew 3 boxes 😭')],
+[O,'🎧',h('ABC: Tech Support and Reel Supplier')+m('Active on 104 of 146 days')+m('1,267 messages on 24 July: Minecraft setup and a reel avalanche')+r('“hi” count: you 114, ABC 28')],
+[K,'🌙',h('Prime time')+B('9 pm')+m('8 to 11 pm was peak Arnav')+m('Only 29 messages between 3 and 5 am')+r('Monday = chattiest. Friday = quietest')],
+[S,'💔',h('Loved, but stingy')+m('You got 292 ❤ and 212 😂')+r('You gave about 52 ❤ and 29 😂')],
+[S,'🐏',h('More gold')+r('i made my acc when i was like a zygote')+m('Ohh so this is where my rams going')+r('Faith in humanity restored 😭')],
+[P,'🌪️',h('The May madness')+B('5,000')+m('messages from 3 to 5 May, more than half of May')+r('US Pacific dates')],
+[P,'💥',h('Records')+m('4 May: 4,131 messages with DEF in one day')+m('18 July: 87 messages in one minute. You sent 71')+r('“ofc i win”')+m('Friends group: 497 reels from others. From you: 1')],
+[Y,'😭',B('3,900')+h('😭 used')+m('526 messages were ONLY 😭')+r('Then 🤣 🙏 🤯 💢')],
+[U,'✨',h('Your one-word shouts')+bar('OMG',263,263)+bar('WHAT',103,263)+bar('HAA',76,263)+bar('OHH',53,263)+bar('LMAOO',51,263)+bar('FRR',49,263)],
+[P,'👋',h('Longest goodbye')+B('50+')+m('e’s in one “Byeeee…”')+r('Leaving was clearly hard')],
+[G,'📞',h('Caller energy')+B('123')+m('audio calls started by you')],
+[Y,'⚡',h('Speed demon')+B('80%+')+m('of your replies to JKL and DEF landed within about a minute')+r('PQR: under half')],
+[O,'📚',h('Word count')+B('94,000')+m('words, about as long as a full novel')],
+[Y,'🔥',B('59')+h('days in a row')+m('20 Aug to 17 Oct, and still going at export')+r('201 active days overall')],
+[S,'⌨️',h('Your typical message')+B('2 words')+m('69% are 3 words or fewer')+r('“bhai” 309, “dude” 294, “lmao” 264, “idk” 244')],
+[U,'📢',h('Shouting')+B('2,500')+m('messages in ALL CAPS, roughly')],
+[U,'☝️',h('One-character king')+bar('just “?”',318,318)+bar('just “😭”',259,318)],
+[P,'✋',h('Wait')+B('300')+m('messages had a “wait” in them')+r('Wait for what, Arnav?')],
+[Y,'📦',h('Reel dealer')+B('1,970')+m('reels, posts and attachments shared')+r('ABC got 978')],
+[G,'🎮',h('The Arnav starter pack')+m('Chess, iPods, RC cars, pixel art')+m('Spider-Man, Stranger Things, Squid Game')+r('Can’t stand: lies, rudeness, Spotify, poha, autocorrect')],
+[U,'🗣️',h('English vs Hindi')+B('87%')+m('English, obviously')+bar('English',87,87)+bar('Hindi',13,87)],
+[G,'❓',h('Curious guy')+B('2,500')+m('messages ended with a question mark')],
+[G,'🏃',h('brb')+B('63')+m('times, 41 of them to ABC')+r('Did you ever come back? 😭')],
+[O,'🤨',h('No way')+B('89')+m('messages where you couldn’t believe it')],
+[S,'📅',h('Consistency')+B('197')+m('different days with at least one message from you')],
+[O,'👑',h('Your title')+B('Certified yapper')+m('Signature move: two words, then 40 more messages')+r('nobody quits minecraft')],
+[U,'😭',h('Made by Claude')+r('Arnav’s note: what is this song choice claude 😭😭😭')+m('Data up to 7 October 2026')+'<button id="again">Watch again</button>']];
+const $=q=>document.querySelector(q),c=$('#c'),s=$('#s'),N=S_.length,D=6500,dur=()=>Math.max(D,c.children.length*1600);
+$('#bars').innerHTML='<i><b></b></i>'.repeat(N);
+const bars=document.querySelectorAll('#bars b');
+let i=0,t=0,on=false,paused=false,muted=false,ac,out,step=0,next=0;
+function tone(f,at,len,type,v,to){const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.setValueAtTime(f,at);if(to)o.frequency.exponentialRampToValueAtTime(to,at+len);g.gain.setValueAtTime(v,at);g.gain.exponentialRampToValueAtTime(.001,at+len);o.connect(g).connect(out);o.start(at);o.stop(at+len)}
+const hz=n=>440*2**((n-69)/12),chords=[[57,60,64],[53,57,60],[48,52,55],[55,59,62]];
+let noise;
+function hit(at,len,f,v){if(!noise){noise=ac.createBuffer(1,ac.sampleRate,ac.sampleRate);const d=noise.getChannelData(0);for(let j=0;j<d.length;j++)d[j]=Math.random()*2-1}
+const n=ac.createBufferSource(),q=ac.createBiquadFilter(),g=ac.createGain();n.buffer=noise;q.type='highpass';q.frequency.value=f;g.gain.setValueAtTime(v,at);g.gain.exponentialRampToValueAtTime(.001,at+len);n.connect(q).connect(g).connect(out);n.start(at);n.stop(at+len)}
+function music(){while(next<ac.currentTime+.2){const k=chords[(step>>4)%4],b=step%16;
+if(b%4==0||b==10)tone(150,next,.25,'sine',.8,42);
+if(b%8==4){hit(next,.18,1500,.35);tone(190,next,.1,'triangle',.25,110)}
+hit(next,b%4==2?.09:.03,8000,b%2?.07:.14);
+if([0,3,6,10,14].includes(b))tone(hz(k[0]-24),next,.22,'sawtooth',.16);
+if(b%8==2)k.forEach(n=>tone(hz(n),next,.3,'square',.035));
+if(step>>5&1&&b%2==0)tone(hz(k[[0,2,1,2,0,1,2,1][b/2]]+24),next,.16,'triangle',.12);
+next+=.125;step++}}
+function sfx(){const a=ac.currentTime;hit(a,.45,2500,.3);tone(900,a,.35,'sine',.2,60);[1,2,3].forEach(n=>tone(500+n*220,a+n*.3,.09,'sine',.18,900+n*300))}
+function show(n){i=Math.max(0,Math.min(N-1,n));t=0;const [bg,e,html]=S_[i];
+s.style.background=bg;s.style.color=[Y,G,S,O,P].includes(bg)?K:'#fff';
+c.innerHTML=html;[...c.children].forEach((x,j)=>x.style.animationDelay=j*.3+'s');
+s.querySelectorAll('.f').forEach(x=>x.remove());
+if(on)for(let j=0;j<(i==N-1?24:7);j++){const x=document.createElement('span');x.className='f';x.textContent=e;x.style.left=Math.random()*90+'%';x.style.animationDelay=Math.random()*3+'s';s.append(x)}
+const B2=['#ffd23f','#ff5fa2','#ffd23f','#3b1dd6','#3b1dd6','#3b1dd6','#ff5fa2','#ffd23f','#ffd23f','#ff5fa2','#ff5fa2','#ff5fa2','#ffd23f','#ffd23f','#3b1dd6','#2ee6a6','#ffd23f','#ff5fa2','#3b1dd6','#3b1dd6','#3b1dd6','#ff5fa2','#ff5fa2','#ff5fa2','#ffd23f','#3b1dd6','#ff5fa2','#ffd23f','#ff5fa2','#ff5fa2','#3b1dd6','#ff5fa2','#3b1dd6','#ff5fa2'];
+s.style.setProperty('--b',B2[i]);$('#art').className='a'+i%3;
+s.querySelectorAll('.w').forEach(x=>x.remove());if(on)s.insertAdjacentHTML('beforeend','<div class="w"></div><div class="w"></div>');
+c.querySelectorAll('.big').forEach(el=>{const txt=el.textContent,v=+txt.replace(/,/g,'');if(!v)return void(txt.length>9&&(el.style.fontSize='76px'));const t0=performance.now();(function up(now){const q=Math.max(0,Math.min(1,(now-t0)/1200));el.textContent=Math.round(v*(1-(1-q)**3)).toLocaleString('en-US');if(q<1)requestAnimationFrame(up)})(t0)});
+c.style.zoom=1;for(let z=1;c.scrollHeight>c.clientHeight&&z>.65;)c.style.zoom=z-=.05;
+bars.forEach((b,j)=>b.style.width=j<i?'100%':'0');
+if(on&&ac)sfx()}
+function setPause(p){paused=p;s.classList.toggle('paused',p);$('#pp').textContent=p?'Resume':'Pause';if(ac)p?ac.suspend():ac.resume()}
+function start(){if(!ac)try{ac=new AudioContext();out=ac.createGain();out.gain.value=muted?0:.5;out.connect(ac.destination);next=ac.currentTime+.1;setInterval(music,50)}catch(e){ac=null}
+on=true;$('nav').hidden=false;setPause(false);show(1)}
+s.onclick=e=>{const id=e.target.id;
+if(id=='go'||id=='again')return start();
+if(id=='pp')return setPause(!paused);
+if(id=='mu'){muted=!muted;e.target.textContent=muted?'Unmute':'Mute';if(out)out.gain.value=muted?0:.5;return}
+if(!on)return;if(paused)setPause(false);
+const x=e.clientX-s.getBoundingClientRect().left;show(i+(x<s.clientWidth/3?-1:1))};
+onkeydown=e=>{if(!on||e.target.tagName=='BUTTON')return;if(e.key=='ArrowRight')show(i+1);if(e.key=='ArrowLeft')show(i-1);if(e.key==' '){e.preventDefault();setPause(!paused)}};
+setInterval(()=>{if(!on||paused||document.hidden)return;t+=100;bars[i].style.width=Math.min(100,t/dur()*100)+'%';if(t>=dur()&&i<N-1)show(i+1)},100);
+show(0);
+</script><div id="st" style="position:fixed;top:4px;left:0;right:0;text-align:center;font-size:12px;color:#888">Finding songs…</div>
+<script>
+/* Songs streamed from Wave, one per slide, in slide order: [title, artist] */
+const WAVE='https://waveapi.arnavbansal252.workers.dev';
+const SONGS=`Sweden|C418
+Minecraft|C418
+Wet Hands|C418
+Subwoofer Lullaby|C418
+Dry Hands|C418
+Haggstrom|C418
+Living Mice|C418
+Mice on Venus|C418
+Clark|C418
+Danny|C418
+Moog City|C418
+Cat|C418
+Key|C418
+Door|C418
+Death|C418
+Aria Math|C418
+Biome Fest|C418
+Blind Spots|C418
+Haunt Muskie|C418
+Taswell|C418
+Dreiton|C418
+Blocks|C418
+Chirp|C418
+Far|C418
+Mall|C418
+Mellohi|C418
+Stal|C418
+Strad|C418
+Pigstep|Lena Raine
+otherside|Lena Raine
+Creator|Lena Raine
+Infinite Amethyst|Lena Raine
+Stand Tall|Lena Raine
+Left to Bloom|Lena Raine`.split('\n').map(l=>l.split('|'));
+const urls=[],song=new Audio();song.loop=true;let done=0,found=0;
+const clean=x=>String(x).toLowerCase().replace(/[^a-z0-9]/g,'');
+async function find([title,artist],n){
+  try{
+    const j=await (await fetch(WAVE+'/api/search/songs?limit=10&query='+encodeURIComponent(title+' '+artist))).json();
+    const list=(j.data&&j.data.results)||[];
+    const names=x=>clean(((x.artists&&x.artists.primary)||[]).map(a=>a.name).join(' ')+(x.primaryArtists||''));
+    const same=list.filter(x=>clean(x.name).includes(clean(title)));
+    const mine=same.filter(x=>names(x).includes(clean(artist)));
+    const hit=mine.find(x=>clean(x.name)===clean(title))||mine[0];
+    const d=hit&&hit.downloadUrl;
+    if(d&&d.length){const q=d.find(x=>x.quality==='160kbps')||d[d.length-1];urls[n]=q.url||q.link;found++}
+  }catch(e){}
+  done++;
+  document.getElementById('st').textContent=done<SONGS.length?`Finding songs… ${done}/${SONGS.length}`:found?`${found} of ${SONGS.length} songs ready`:'Couldn’t reach Wave, using the built-in beat';
+}
+let nextSong=0;
+for(let w=0;w<4;w++)(async()=>{while(nextSong<SONGS.length){const n=nextSong++;await find(SONGS[n],n);if(on&&n===i)playSong(n)}})();
+function playSong(n){
+  song.pause();
+  const have=urls.filter(Boolean),u=urls[n]||have[n%have.length];
+  if(!u){song.removeAttribute('src');return}
+  song.src=u;song.muted=muted;
+  if(!paused)song.play().catch(()=>{});
+}
+const beat=music;music=()=>{if(song.paused)beat();else next=ac.currentTime+.1};
+const show0=show;show=n=>{show0(n);if(on){if(i===0)c.querySelector('#go')?.remove();playSong(i);document.getElementById('st').hidden=true}};
+const start0=start;start=()=>{start0();show(0)};
+const pause0=setPause;setPause=p=>{pause0(p);if(p)song.pause();else if(song.src)song.play().catch(()=>{})};
+setInterval(()=>{song.muted=muted},100);
+</script>
+<style>
+#xb{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:9;background:#ffd23f;color:#17112b;font-weight:700}
+#xp{position:fixed;inset:0;z-index:10;overflow:auto;background:#17112b;color:#fff;padding:calc(16px + env(safe-area-inset-top,0px)) 16px 40px}
+#xp[hidden]{display:none}#xp>*{max-width:420px;margin:0 auto 10px}
+.xr{display:flex;gap:8px;align-items:center}.xr span{flex:1}.xr button,.xr a,#xc{font:inherit;font-size:15px;background:#fff;color:#17112b;border:0;border-radius:20px;padding:8px 14px;text-decoration:none}
+</style>
+<button id="xb">Export</button>
+<div id="xp" hidden><div class="xr"><span><b>Export slides</b></span><button id="xc">Close</button></div>
+<p id="xm">Tap Record on a slide, keep this tab open while it records, then Save. Wait for the songs to finish loading first.</p><div id="xl"></div></div>
+<script>
+(()=>{
+const q=id=>document.getElementById(id);let busy=false;
+const light=[Y,G,S,O,P];
+function wrap(x,text,w){const out=[];let l='';for(const word of text.split(' ')){const t=l?l+' '+word:word;if(x.measureText(t).width>w&&l){out.push(l);l=word}else l=t}out.push(l);return out}
+function box(x,a,b,w,h,r,col){x.fillStyle=col;x.beginPath();x.roundRect?x.roundRect(a,b,w,h,r):x.rect(a,b,w,h);x.fill()}
+function blocks(x,n){
+  const d=document.createElement('div');d.innerHTML=S_[n][2];
+  return [...d.children].filter(e=>e.tagName!='BUTTON').map(e=>{
+    const txt=e.textContent;
+    if(e.matches('h1')||e.matches('.big')){
+      const big=e.matches('.big');let size=big?104:48;
+      const font=()=>x.font=`${size}px Anton,Impact,sans-serif`;font();
+      const up=txt.toUpperCase();
+      while(size>24&&up.split(' ').some(w=>x.measureText(w).width>374))size-=4,font();
+      const lines=wrap(x,up,374),f=x.font,lh=size*1.14;
+      return {h:lines.length*lh,draw:y=>{x.font=f;x.fillStyle='#fff';lines.forEach((l,j)=>x.fillText(l,28,y+j*lh))}}}
+    if(e.matches('.row')){
+      const [name,val]=[e.querySelector('b').textContent,e.querySelector('span span').textContent],p=parseFloat(e.querySelector('em').style.width)/100;
+      return {h:58,draw:y=>{box(x,28,y,374,58,14,'#120d24');x.fillStyle='#fff';x.font='700 18px "Space Grotesk",sans-serif';x.fillText(name,42,y+10);x.textAlign='right';x.fillText(val,388,y+10);x.textAlign='left';box(x,42,y+39,346*p,10,5,'#ffd23f')}}}
+    x.font='700 20px "Space Grotesk",sans-serif';
+    const lines=wrap(x,txt,300),w=Math.max(...lines.map(l=>x.measureText(l).width))+36,h=lines.length*27+26,r=e.matches('.r'),left=r?402-w:28;
+    return {h,draw:y=>{box(x,left,y,w,h,20,r?'#120d24':'#fff');x.fillStyle=r?'#fff':'#120d24';x.font='700 20px "Space Grotesk",sans-serif';lines.forEach((l,j)=>x.fillText(l,left+18,y+15+j*27))}}
+  })
+}
+function paint(x,n,list,t){
+  const H=764,[bg,emoji]=S_[n],accent=bg==Y?P:Y;
+  x.setTransform(1080/430,0,0,1080/430,0,0);x.textBaseline='top';x.textAlign='left';
+  x.fillStyle=bg;x.fillRect(0,0,430,H);
+  x.globalAlpha=.18;x.fillStyle=accent;
+  for(const [a,b,r] of [[430,30,110],[0,750,150]]){x.beginPath();x.arc(a,b,r+t*3,0,7);x.fill()}
+  x.globalAlpha=1;
+  const total=list.reduce((a,b)=>a+b.h+16,-16),k=Math.min(1,660/total);
+  x.save();x.translate(215*(1-k),(H-total*k)/2);x.scale(k,k);
+  let y=0;list.forEach((b,j)=>{const p=Math.max(0,Math.min(1,(t-j*.3)/.45));x.globalAlpha=p;b.draw(y+28*(1-p));y+=b.h+16});
+  x.restore();x.globalAlpha=1;x.font='32px sans-serif';
+  for(let j=0;j<7;j++){const u=t-j*.45;if(u>0)x.fillText(emoji,(j*137+30)%390,H-u*230)}
+}
+const type=['video/mp4;codecs=avc1.42E028,mp4a.40.2','video/mp4','video/webm'].find(m=>window.MediaRecorder&&MediaRecorder.isTypeSupported(m));
+async function record(n,row,btn){
+  if(busy)return;
+  if(!type){q('xm').textContent='This browser can’t record video. Try the latest Chrome or Safari.';return}
+  busy=true;btn.textContent='Recording…';
+  const xac=new AudioContext(),dest=xac.createMediaStreamDestination();xac.resume();
+  const old={ac,out,next,step};let timer,src;
+  try{
+    await Promise.all([document.fonts.load('48px Anton'),document.fonts.load('700 20px "Space Grotesk"')]).catch(()=>{});
+    const cv=document.createElement('canvas');cv.width=1080;cv.height=1920;
+    const x=cv.getContext('2d'),list=blocks(x,n),secs=Math.max(7,list.length*1.6);
+    let u=urls[n];
+    if(!u&&document.title&&urls.filter(Boolean).length&&SONGS.every(a=>a[1]=='C418'||a[1]=='Lena Raine')){const h=urls.filter(Boolean);u=h[n%h.length]}
+    let real=false;
+    if(u)try{
+      const buf=await xac.decodeAudioData(await (await fetch(u)).arrayBuffer());
+      src=xac.createBufferSource();src.buffer=buf;src.loop=true;src.connect(dest);
+      src.start(0,buf.duration>45?30:0);real=true;
+    }catch(e){}
+    if(!real){ac=xac;out=xac.createGain();out.gain.value=.5;out.connect(dest);next=xac.currentTime+.05;step=0;music();timer=setInterval(music,50)}
+    paint(x,n,list,0);
+    const rec=new MediaRecorder(new MediaStream([...cv.captureStream(30).getVideoTracks(),...dest.stream.getAudioTracks()]),{mimeType:type,videoBitsPerSecond:8e6}),parts=[];
+    rec.ondataavailable=e=>e.data.size&&parts.push(e.data);
+    const stopped=new Promise(r=>rec.onstop=r);rec.start();
+    const t0=performance.now();
+    await new Promise(done=>(function f(){const t=(performance.now()-t0)/1000;paint(x,n,list,Math.min(t,secs));t<secs?requestAnimationFrame(f):done()})());
+    rec.stop();await stopped;
+    const ext=type.includes('mp4')?'mp4':'webm',file=new File(parts,`arnav-wrapped-${String(n+1).padStart(2,'0')}.${ext}`,{type:type.split(';')[0]});
+    row.querySelectorAll('a,.sh').forEach(e=>e.remove());
+    const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=file.name;a.textContent='Save';row.append(a);
+    if(navigator.canShare&&navigator.canShare({files:[file]})){const b=document.createElement('button');b.className='sh';b.textContent='Share';b.onclick=()=>navigator.share({files:[file]}).catch(()=>{});row.append(b)}
+    q('xm').textContent=(real?`Slide ${n+1} is ready.`:`Slide ${n+1} is ready, but its song couldn’t be loaded, so it has the built-in beat.`)+(ext=='webm'?' This browser only makes WebM, which Instagram may reject. Use Safari or the latest Chrome for MP4.':'');
+  }catch(e){q('xm').textContent='Recording failed: '+e.message}
+  finally{
+    clearInterval(timer);try{src&&src.stop()}catch(e){}
+    ({ac,out,next,step}=old);if(ac)next=ac.currentTime+.1;xac.close();busy=false;btn.textContent='Record';
+  }
+}
+S_.forEach((sl,n)=>{
+  const row=document.createElement('p');row.className='xr';
+  const d=document.createElement('div');d.innerHTML=sl[2];
+  const name=document.createElement('span');name.textContent=`${n+1}. ${(d.querySelector('h1')||d.firstChild).textContent}`;
+  const b=document.createElement('button');b.textContent='Record';b.onclick=()=>record(n,row,b);
+  row.append(name,b);q('xl').append(row);
+});
+q('xb').onclick=()=>{if(on)setPause(true);q('xp').hidden=false};
+q('xc').onclick=()=>{if(!busy)q('xp').hidden=true};
+})();
+</script>
+</body></html>
