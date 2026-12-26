@@ -1,5 +1,6 @@
 
 import os
+import sys
 import subprocess
 from pathlib import Path
 
@@ -16,21 +17,12 @@ PROFILES_DIR.mkdir(exist_ok=True)
 
 # Find Chrome
 CHROME_PATHS = [
-    os.path.expandvars(
-        r"%PROGRAMFILES%\Google\Chrome\Application\chrome.exe"
-    ),
-    os.path.expandvars(
-        r"%PROGRAMFILES(X86)%\Google\Chrome\Application\chrome.exe"
-    ),
-    os.path.expandvars(
-        r"%LOCALAPPDATA%\Google\Chrome\Application\chrome.exe"
-    )
+    os.path.expandvars(r"%PROGRAMFILES%\Google\Chrome\Application\chrome.exe"),
+    os.path.expandvars(r"%PROGRAMFILES(X86)%\Google\Chrome\Application\chrome.exe"),
+    os.path.expandvars(r"%LOCALAPPDATA%\Google\Chrome\Application\chrome.exe")
 ]
 
-CHROME = next(
-    (p for p in CHROME_PATHS if os.path.isfile(p)),
-    None
-)
+CHROME = next((p for p in CHROME_PATHS if os.path.isfile(p)), None)
 
 if not CHROME:
     print("Chrome installation not found!")
@@ -45,7 +37,12 @@ if not CHROME:
 def profile_path(number):
     return PROFILES_DIR / f"Profile {number}"
 
+
 def open_profile(number):
+    if number < 1:
+        print("Profile number must be at least 1.")
+        return
+
     folder = profile_path(number)
     folder.mkdir(parents=True, exist_ok=True)
 
@@ -79,11 +76,9 @@ def add_profile():
 
         TOTAL_PROFILES = number
 
-        folder = profile_path(number)
-        folder.mkdir(parents=True, exist_ok=True)
+        profile_path(number).mkdir(parents=True, exist_ok=True)
 
         print(f"\nProfile {number} created!")
-
         open_profile(number)
 
     except ValueError:
@@ -102,7 +97,6 @@ def main():
     print(f"\nAvailable profiles: 1 - {TOTAL_PROFILES}")
 
     while True:
-
         print("\n" + "-" * 40)
 
         answer = input(
@@ -113,7 +107,6 @@ def main():
             add_profile()
 
         elif answer in ["no", "n"]:
-
             print("\nAvailable profiles:")
 
             for i in range(1, TOTAL_PROFILES + 1):
@@ -139,5 +132,16 @@ def main():
             print("Please enter yes, no, or exit.")
 
 
+# ==============================
+# ENTRY POINT
+# ==============================
+
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) > 1:
+        try:
+            number = int(sys.argv[1])
+            open_profile(number)
+        except ValueError:
+            print("Usage: cld [profile_number]")
+    else:
+        main()
